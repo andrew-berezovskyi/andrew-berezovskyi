@@ -6,4 +6,6 @@
 - The QEMU and legacy .NET icons are from [Simple Icons](https://github.com/simple-icons/simple-icons) under [CC0 1.0 Universal](https://github.com/simple-icons/simple-icons/blob/develop/LICENSE.md).
 - The neutral project and website symbols are from [GitHub Octicons](https://github.com/primer/octicons) under the [MIT License](OCTICONS-LICENSE.txt), recolored for this profile.
 
+- The technology tiles in `tiles/` reuse the credited logo artwork with local, rounded SVG backgrounds.
+
 Brand names and trademarks remain with their respective owners.

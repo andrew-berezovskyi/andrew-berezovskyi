@@ -4,7 +4,7 @@
 
 I'm a bachelor's student at Igor Sikorsky Kyiv Polytechnic Institute building an independent operating system in Rust, backend APIs, database-driven applications, and full-stack software. My interests also include computer networks and industrial automation.
 
-<a href="https://andrew-berezovskyi.github.io/portfolio/"><img src="./assets/icons/globe.svg" width="18" height="18" alt="Website icon">&nbsp;<strong>Portfolio</strong></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/andrew-berezovskyi-83131a397/"><img src="./assets/icons/linkedin.svg" width="18" height="18" alt="LinkedIn logo">&nbsp;<strong>LinkedIn</strong></a>
+[Portfolio](https://andrew-berezovskyi.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/andrew-berezovskyi-83131a397/)
 
 ## Featured project — B-nix OS
 
@@ -20,7 +20,7 @@ An independent x86-64 desktop operating system with a custom modular monolithic 
 - **In development:** Silver Birch's shared Rust renderer and UI toolkit have working host-side previews and native-memory verification. Production SMP scheduling, persistent storage, native graphical display and input still require integration.
 - **Roadmap:** native networking and application services, with Linux and Windows application compatibility as long-term research goals.
 
-<img src="./assets/icons/rust.svg" width="18" height="18" alt="Rust logo">&nbsp;Rust · x86-64 assembly · UEFI · Limine · <img src="./assets/icons/qemu.svg" width="18" height="18" alt="QEMU logo">&nbsp;QEMU · Cargo
+<img src="./assets/tiles/rust.svg" width="28" height="28" alt="Rust" title="Rust" align="middle"> <img src="./assets/tiles/qemu.svg" width="28" height="28" alt="QEMU" title="QEMU" align="middle">
 
 **[Repository](https://github.com/andrew-berezovskyi/B-nix-OS)** · **[Official website](https://andrew-berezovskyi.github.io/B-nix-OS/)** · [Roadmap](https://github.com/andrew-berezovskyi/B-nix-OS/blob/main/ROADMAP.md) · [Verified status](https://github.com/andrew-berezovskyi/B-nix-OS/blob/main/docs/STATUS.md)
 
@@ -28,85 +28,67 @@ An independent x86-64 desktop operating system with a custom modular monolithic 
 
 ### Full-stack development
 
-#### <img src="./assets/projects/playboard.svg" width="26" height="26" alt="PlayBoard logo"> [PlayBoard](https://github.com/andrew-berezovskyi/PlayBoard)
+#### <img src="./assets/projects/playboard.svg" width="28" height="28" align="middle" alt="PlayBoard logo"> [PlayBoard](https://github.com/andrew-berezovskyi/PlayBoard)
 
-Bilingual board-game platform with lessons, matchmaking, live games and a Vue storefront.
+Bilingual board-game platform with lessons, matchmaking, live games and a Vue storefront. It is in public beta, with automated build, integration and browser checks.
 
-**Status:** Public beta · automated build, integration and browser checks.
+<img src="./assets/tiles/typescript.svg" width="28" height="28" alt="TypeScript" title="TypeScript" align="middle"> <img src="./assets/tiles/react.svg" width="28" height="28" alt="React" title="React" align="middle"> <img src="./assets/tiles/vuejs.svg" width="28" height="28" alt="Vue 3" title="Vue 3" align="middle"> <img src="./assets/tiles/fastify.svg" width="28" height="28" alt="Fastify" title="Fastify" align="middle"> <img src="./assets/tiles/socketio.svg" width="28" height="28" alt="Socket.IO" title="Socket.IO" align="middle"> <img src="./assets/tiles/php.svg" width="28" height="28" alt="PHP / PDO" title="PHP / PDO" align="middle"> <img src="./assets/tiles/postgresql.svg" width="28" height="28" alt="PostgreSQL" title="PostgreSQL" align="middle"> <img src="./assets/tiles/docker.svg" width="28" height="28" alt="Docker / Docker Compose" title="Docker / Docker Compose" align="middle">
 
-<img src="./assets/icons/typescript.svg" width="18" height="18" alt="TypeScript logo">&nbsp;TypeScript · <img src="./assets/icons/react.svg" width="18" height="18" alt="React logo">&nbsp;React · <img src="./assets/icons/vuejs.svg" width="18" height="18" alt="Vue 3 logo">&nbsp;Vue 3 · <img src="./assets/icons/fastify.svg" width="18" height="18" alt="Fastify logo">&nbsp;Fastify · <img src="./assets/icons/socketio.svg" width="18" height="18" alt="Socket.IO logo">&nbsp;Socket.IO · <img src="./assets/icons/php.svg" width="18" height="18" alt="PHP/PDO logo">&nbsp;PHP/PDO · <img src="./assets/icons/postgresql.svg" width="18" height="18" alt="PostgreSQL logo">&nbsp;PostgreSQL · <img src="./assets/icons/docker.svg" width="18" height="18" alt="Docker logo">&nbsp;Docker
+**[Live demo](https://playboard-rc19.onrender.com/)**
 
-**[Repository](https://github.com/andrew-berezovskyi/PlayBoard)** · **[Live demo](https://playboard-rc19.onrender.com/)**
+#### <img src="./assets/projects/book.svg" width="28" height="28" align="middle" alt="Workshop icon"> [SkillBridge](https://github.com/andrew-berezovskyi/SkillBridge)
 
-#### <img src="./assets/projects/book.svg" width="26" height="26" alt="Workshop icon"> [SkillBridge](https://github.com/andrew-berezovskyi/SkillBridge)
+Server-rendered workshop discovery and enrollment application with organizer workflows, capacity constraints and transactional updates. This educational project includes automated tests and a local Docker environment.
 
-Server-rendered workshop discovery and enrollment application with organizer workflows, capacity constraints and transactional updates.
-
-**Status:** Educational project · automated tests and local Docker environment.
-
-<img src="./assets/icons/python.svg" width="18" height="18" alt="Python logo">&nbsp;Python · <img src="./assets/icons/django.svg" width="18" height="18" alt="Django logo">&nbsp;Django · <img src="./assets/icons/htmx.svg" width="18" height="18" alt="HTMX logo">&nbsp;HTMX · <img src="./assets/icons/bootstrap.svg" width="18" height="18" alt="Bootstrap logo">&nbsp;Bootstrap · <img src="./assets/icons/sqlite.svg" width="18" height="18" alt="SQLite logo">&nbsp;SQLite
-
-**[Repository](https://github.com/andrew-berezovskyi/SkillBridge)**
+<img src="./assets/tiles/python.svg" width="28" height="28" alt="Python" title="Python" align="middle"> <img src="./assets/tiles/django.svg" width="28" height="28" alt="Django" title="Django" align="middle"> <img src="./assets/tiles/htmx.svg" width="28" height="28" alt="HTMX" title="HTMX" align="middle"> <img src="./assets/tiles/bootstrap.svg" width="28" height="28" alt="Bootstrap" title="Bootstrap" align="middle"> <img src="./assets/tiles/sqlite.svg" width="28" height="28" alt="SQLite" title="SQLite" align="middle">
 
 ### Backend & API engineering
 
-#### <img src="./assets/projects/calendar.svg" width="26" height="26" alt="Booking calendar icon"> [Conference Room Booking API](https://github.com/andrew-berezovskyi/Conference-Booking-API)
+#### <img src="./assets/projects/calendar.svg" width="28" height="28" align="middle" alt="Booking calendar icon"> [Conference Room Booking API](https://github.com/andrew-berezovskyi/Conference-Booking-API)
 
-REST API for availability, time-slot bookings, pricing and utilization reports, with transactional overlap prevention.
+REST API for availability, time-slot bookings, pricing and utilization reports, with transactional overlap prevention. A tested educational reference implementation.
 
-**Status:** Tested educational reference implementation.
+<img src="./assets/tiles/python.svg" width="28" height="28" alt="Python standard library" title="Python standard library" align="middle"> <img src="./assets/tiles/sqlite.svg" width="28" height="28" alt="SQLite" title="SQLite" align="middle"> <img src="./assets/tiles/openapi.svg" width="28" height="28" alt="OpenAPI" title="OpenAPI" align="middle"> <img src="./assets/tiles/docker.svg" width="28" height="28" alt="Docker / Docker Compose" title="Docker / Docker Compose" align="middle">
 
-<img src="./assets/icons/python.svg" width="18" height="18" alt="Python standard library logo">&nbsp;Python standard library · <img src="./assets/icons/sqlite.svg" width="18" height="18" alt="SQLite logo">&nbsp;SQLite · <img src="./assets/icons/openapi.svg" width="18" height="18" alt="OpenAPI logo">&nbsp;OpenAPI · <img src="./assets/icons/docker.svg" width="18" height="18" alt="Docker logo">&nbsp;Docker
+#### <img src="./assets/projects/pulse.svg" width="28" height="28" align="middle" alt="Equipment monitoring icon"> [Equipment-Monitoring](https://github.com/andrew-berezovskyi/Equipment-Monitoring)
 
-**[Repository](https://github.com/andrew-berezovskyi/Conference-Booking-API)**
+University team Web API for equipment registration, measurements, threshold warnings and maintenance planning. Containerized coursework with SQLite and PostgreSQL integration checks.
 
-#### <img src="./assets/projects/pulse.svg" width="26" height="26" alt="Equipment monitoring icon"> [Equipment-Monitoring](https://github.com/andrew-berezovskyi/Equipment-Monitoring)
-
-University team Web API for equipment registration, measurements, threshold warnings and maintenance planning.
-
-**Status:** Containerized coursework · SQLite and PostgreSQL integration checks.
-
-<img src="./assets/icons/csharp.svg" width="18" height="18" alt="C# logo">&nbsp;C# · <img src="./assets/icons/dotnetcore.svg" width="18" height="18" alt="ASP.NET Core logo">&nbsp;ASP.NET Core · EF Core · <img src="./assets/icons/postgresql.svg" width="18" height="18" alt="PostgreSQL logo">&nbsp;PostgreSQL · xUnit · Testcontainers · <img src="./assets/icons/docker.svg" width="18" height="18" alt="Docker Compose logo">&nbsp;Docker Compose
-
-**[Repository](https://github.com/andrew-berezovskyi/Equipment-Monitoring)**
+<img src="./assets/tiles/csharp.svg" width="28" height="28" alt="C#" title="C#" align="middle"> <img src="./assets/tiles/dotnetcore.svg" width="28" height="28" alt="ASP.NET Core" title="ASP.NET Core" align="middle"> <img src="./assets/tiles/postgresql.svg" width="28" height="28" alt="PostgreSQL" title="PostgreSQL" align="middle"> <img src="./assets/tiles/docker.svg" width="28" height="28" alt="Docker / Docker Compose" title="Docker / Docker Compose" align="middle">
 
 ### Database & desktop engineering
 
-#### <img src="./assets/projects/database.svg" width="26" height="26" alt="Database icon"> [Meridian Hotels](https://github.com/andrew-berezovskyi/Meridian-Hotels)
+#### <img src="./assets/projects/database.svg" width="28" height="28" align="middle" alt="Database icon"> [Meridian Hotels](https://github.com/andrew-berezovskyi/Meridian-Hotels)
 
-Windows desktop application and SQL Server database for hotel availability, bookings, payment summaries and transactional tariff updates.
+Windows desktop application and SQL Server database for hotel availability, bookings, payment summaries and transactional tariff updates. Database programming coursework with automated installation and rollback checks.
 
-**Status:** Database programming coursework · automated installation and rollback checks.
-
-<img src="./assets/icons/csharp.svg" width="18" height="18" alt="C# logo">&nbsp;C# · <img src="./assets/icons/dot-net.svg" width="18" height="18" alt=".NET logo">&nbsp;.NET · Windows Forms · ADO.NET · T-SQL · <img src="./assets/icons/microsoftsqlserver.svg" width="18" height="18" alt="SQL Server logo">&nbsp;SQL Server
-
-**[Repository](https://github.com/andrew-berezovskyi/Meridian-Hotels)**
+<img src="./assets/tiles/csharp.svg" width="28" height="28" alt="C#" title="C#" align="middle"> <img src="./assets/tiles/dot-net.svg" width="28" height="28" alt=".NET" title=".NET" align="middle"> <img src="./assets/tiles/microsoftsqlserver.svg" width="28" height="28" alt="SQL Server" title="SQL Server" align="middle">
 
 ## Technology stack
 
 **Programming languages**
 
-<img src="./assets/icons/rust.svg" width="20" height="20" alt="Rust logo">&nbsp;Rust · <img src="./assets/icons/python.svg" width="20" height="20" alt="Python logo">&nbsp;Python · <img src="./assets/icons/csharp.svg" width="20" height="20" alt="C# logo">&nbsp;C# · <img src="./assets/icons/typescript.svg" width="20" height="20" alt="TypeScript logo">&nbsp;TypeScript · <img src="./assets/icons/javascript.svg" width="20" height="20" alt="JavaScript logo">&nbsp;JavaScript · <img src="./assets/icons/php.svg" width="20" height="20" alt="PHP logo">&nbsp;PHP · SQL · x86-64 assembly · <img src="./assets/icons/c.svg" width="20" height="20" alt="C (legacy kernel work) logo">&nbsp;C (legacy kernel work)
+<img src="./assets/tiles/rust.svg" width="48" height="48" alt="Rust" title="Rust" align="middle"> <img src="./assets/tiles/python.svg" width="48" height="48" alt="Python" title="Python" align="middle"> <img src="./assets/tiles/csharp.svg" width="48" height="48" alt="C#" title="C#" align="middle"> <img src="./assets/tiles/typescript.svg" width="48" height="48" alt="TypeScript" title="TypeScript" align="middle"> <img src="./assets/tiles/javascript.svg" width="48" height="48" alt="JavaScript" title="JavaScript" align="middle"> <img src="./assets/tiles/php.svg" width="48" height="48" alt="PHP" title="PHP" align="middle"> <img src="./assets/tiles/c.svg" width="48" height="48" alt="C (legacy kernel work)" title="C (legacy kernel work)" align="middle">
 
 **Systems programming**
 
-<img src="./assets/icons/rust.svg" width="20" height="20" alt="Rust logo">&nbsp;Rust · <img src="./assets/icons/qemu.svg" width="20" height="20" alt="QEMU logo">&nbsp;QEMU · UEFI · Limine · Cargo · WSL2
+<img src="./assets/tiles/rust.svg" width="48" height="48" alt="Rust" title="Rust" align="middle"> <img src="./assets/tiles/qemu.svg" width="48" height="48" alt="QEMU" title="QEMU" align="middle"> <img src="./assets/tiles/linux.svg" width="48" height="48" alt="WSL2" title="WSL2 (Linux)" align="middle">
 
 **Backend engineering**
 
-<img src="./assets/icons/dotnetcore.svg" width="20" height="20" alt="ASP.NET Core logo">&nbsp;ASP.NET Core · EF Core · <img src="./assets/icons/django.svg" width="20" height="20" alt="Django logo">&nbsp;Django · <img src="./assets/icons/fastify.svg" width="20" height="20" alt="Fastify logo">&nbsp;Fastify · <img src="./assets/icons/socketio.svg" width="20" height="20" alt="Socket.IO logo">&nbsp;Socket.IO · REST · <img src="./assets/icons/openapi.svg" width="20" height="20" alt="OpenAPI logo">&nbsp;OpenAPI
+<img src="./assets/tiles/dotnetcore.svg" width="48" height="48" alt="ASP.NET Core" title="ASP.NET Core" align="middle"> <img src="./assets/tiles/django.svg" width="48" height="48" alt="Django" title="Django" align="middle"> <img src="./assets/tiles/fastify.svg" width="48" height="48" alt="Fastify" title="Fastify" align="middle"> <img src="./assets/tiles/socketio.svg" width="48" height="48" alt="Socket.IO" title="Socket.IO" align="middle"> <img src="./assets/tiles/openapi.svg" width="48" height="48" alt="OpenAPI" title="OpenAPI" align="middle">
 
 **Frontend development**
 
-<img src="./assets/icons/react.svg" width="20" height="20" alt="React logo">&nbsp;React · <img src="./assets/icons/vuejs.svg" width="20" height="20" alt="Vue logo">&nbsp;Vue · <img src="./assets/icons/astro.svg" width="20" height="20" alt="Astro logo">&nbsp;Astro · <img src="./assets/icons/html5.svg" width="20" height="20" alt="HTML logo">&nbsp;HTML · <img src="./assets/icons/css3.svg" width="20" height="20" alt="CSS logo">&nbsp;CSS · <img src="./assets/icons/bootstrap.svg" width="20" height="20" alt="Bootstrap logo">&nbsp;Bootstrap · <img src="./assets/icons/htmx.svg" width="20" height="20" alt="HTMX logo">&nbsp;HTMX
+<img src="./assets/tiles/react.svg" width="48" height="48" alt="React" title="React" align="middle"> <img src="./assets/tiles/vuejs.svg" width="48" height="48" alt="Vue" title="Vue" align="middle"> <img src="./assets/tiles/astro.svg" width="48" height="48" alt="Astro" title="Astro" align="middle"> <img src="./assets/tiles/html5.svg" width="48" height="48" alt="HTML5" title="HTML5" align="middle"> <img src="./assets/tiles/css3.svg" width="48" height="48" alt="CSS3" title="CSS3" align="middle"> <img src="./assets/tiles/bootstrap.svg" width="48" height="48" alt="Bootstrap" title="Bootstrap" align="middle"> <img src="./assets/tiles/htmx.svg" width="48" height="48" alt="HTMX" title="HTMX" align="middle">
 
 **Databases**
 
-<img src="./assets/icons/postgresql.svg" width="20" height="20" alt="PostgreSQL logo">&nbsp;PostgreSQL · <img src="./assets/icons/microsoftsqlserver.svg" width="20" height="20" alt="SQL Server logo">&nbsp;SQL Server · <img src="./assets/icons/sqlite.svg" width="20" height="20" alt="SQLite logo">&nbsp;SQLite · ADO.NET
+<img src="./assets/tiles/postgresql.svg" width="48" height="48" alt="PostgreSQL" title="PostgreSQL" align="middle"> <img src="./assets/tiles/microsoftsqlserver.svg" width="48" height="48" alt="SQL Server" title="SQL Server" align="middle"> <img src="./assets/tiles/sqlite.svg" width="48" height="48" alt="SQLite" title="SQLite" align="middle">
 
 **Tools & platforms**
 
-<img src="./assets/icons/git.svg" width="20" height="20" alt="Git logo">&nbsp;Git · <img src="./assets/icons/githubactions.svg" width="20" height="20" alt="GitHub Actions logo">&nbsp;GitHub Actions · <img src="./assets/icons/docker.svg" width="20" height="20" alt="Docker Compose logo">&nbsp;Docker Compose · <img src="./assets/icons/linux.svg" width="20" height="20" alt="Linux/WSL2 logo">&nbsp;Linux/WSL2 · <img src="./assets/icons/windows11.svg" width="20" height="20" alt="Windows logo">&nbsp;Windows · xUnit
+<img src="./assets/tiles/git.svg" width="48" height="48" alt="Git" title="Git" align="middle"> <img src="./assets/tiles/githubactions.svg" width="48" height="48" alt="GitHub Actions" title="GitHub Actions" align="middle"> <img src="./assets/tiles/docker.svg" width="48" height="48" alt="Docker / Docker Compose" title="Docker / Docker Compose" align="middle"> <img src="./assets/tiles/linux.svg" width="48" height="48" alt="Linux / WSL2" title="Linux / WSL2" align="middle"> <img src="./assets/tiles/windows11.svg" width="48" height="48" alt="Windows" title="Windows" align="middle">
 
 ## Education
 
