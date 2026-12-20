@@ -32,7 +32,7 @@ An independent x86-64 desktop operating system with a custom modular monolithic 
 
 Bilingual board-game platform with lessons, matchmaking, live games and a Vue storefront. It is in public beta, with automated build, integration and browser checks.
 
-<img src="./assets/tiles/typescript.svg" width="28" height="28" alt="TypeScript" title="TypeScript" align="middle"> <img src="./assets/tiles/react.svg" width="28" height="28" alt="React" title="React" align="middle"> <img src="./assets/tiles/vuejs.svg" width="28" height="28" alt="Vue 3" title="Vue 3" align="middle"> <img src="./assets/tiles/fastify.svg" width="28" height="28" alt="Fastify" title="Fastify" align="middle"> <img src="./assets/tiles/socketio.svg" width="28" height="28" alt="Socket.IO" title="Socket.IO" align="middle"> <img src="./assets/tiles/php.svg" width="28" height="28" alt="PHP / PDO" title="PHP / PDO" align="middle"> <img src="./assets/tiles/postgresql.svg" width="28" height="28" alt="PostgreSQL" title="PostgreSQL" align="middle"> <img src="./assets/tiles/docker.svg" width="28" height="28" alt="Docker / Docker Compose" title="Docker / Docker Compose" align="middle">
+<img src="./assets/tiles/typescript.svg" width="28" height="28" alt="TypeScript" title="TypeScript" align="middle"> <img src="./assets/tiles/react.svg" width="28" height="28" alt="React" title="React" align="middle"> <img src="./assets/tiles/vuejs.svg" width="28" height="28" alt="Vue 3" title="Vue 3" align="middle"> <img src="./assets/tiles/fastify.svg" width="28" height="28" alt="Fastify" title="Fastify" align="middle"> <img src="./assets/tiles/socketio.svg" width="28" height="28" alt="Socket.IO" title="Socket.IO" align="middle"> <img src="./assets/tiles/php.svg" width="28" height="28" alt="PHP / PDO" title="PHP / PDO" align="middle"> <img src="./assets/tiles/postgresql.svg" width="28" height="28" alt="PostgreSQL" title="PostgreSQL" align="middle"> <img src="./assets/tiles/docker.svg" width="28" height="28" alt="Docker" title="Docker" align="middle">
 
 **[Live demo](https://playboard-rc19.onrender.com/)**
 
@@ -48,13 +48,13 @@ Server-rendered workshop discovery and enrollment application with organizer wor
 
 REST API for availability, time-slot bookings, pricing and utilization reports, with transactional overlap prevention. A tested educational reference implementation.
 
-<img src="./assets/tiles/python.svg" width="28" height="28" alt="Python standard library" title="Python standard library" align="middle"> <img src="./assets/tiles/sqlite.svg" width="28" height="28" alt="SQLite" title="SQLite" align="middle"> <img src="./assets/tiles/openapi.svg" width="28" height="28" alt="OpenAPI" title="OpenAPI" align="middle"> <img src="./assets/tiles/docker.svg" width="28" height="28" alt="Docker / Docker Compose" title="Docker / Docker Compose" align="middle">
+<img src="./assets/tiles/python.svg" width="28" height="28" alt="Python standard library" title="Python standard library" align="middle"> <img src="./assets/tiles/sqlite.svg" width="28" height="28" alt="SQLite" title="SQLite" align="middle"> <img src="./assets/tiles/openapi.svg" width="28" height="28" alt="OpenAPI" title="OpenAPI" align="middle"> <img src="./assets/tiles/docker.svg" width="28" height="28" alt="Docker" title="Docker" align="middle">
 
 #### <img src="./assets/projects/pulse.svg" width="28" height="28" align="absmiddle" alt="Equipment monitoring icon"> [Equipment-Monitoring](https://github.com/andrew-berezovskyi/Equipment-Monitoring)
 
 University team Web API for equipment registration, measurements, threshold warnings and maintenance planning. Containerized coursework with SQLite and PostgreSQL integration checks.
 
-<img src="./assets/tiles/csharp.svg" width="28" height="28" alt="C#" title="C#" align="middle"> <img src="./assets/tiles/dotnetcore.svg" width="28" height="28" alt="ASP.NET Core" title="ASP.NET Core" align="middle"> <img src="./assets/tiles/postgresql.svg" width="28" height="28" alt="PostgreSQL" title="PostgreSQL" align="middle"> <img src="./assets/tiles/docker.svg" width="28" height="28" alt="Docker / Docker Compose" title="Docker / Docker Compose" align="middle">
+<img src="./assets/tiles/csharp.svg" width="28" height="28" alt="C#" title="C#" align="middle"> <img src="./assets/tiles/dotnetcore.svg" width="28" height="28" alt="ASP.NET Core" title="ASP.NET Core" align="middle"> <img src="./assets/tiles/postgresql.svg" width="28" height="28" alt="PostgreSQL" title="PostgreSQL" align="middle"> <img src="./assets/tiles/docker.svg" width="28" height="28" alt="Docker Compose" title="Docker Compose" align="middle">
 
 ### Database & desktop engineering
 
@@ -88,7 +88,7 @@ Windows desktop application and SQL Server database for hotel availability, book
 
 **Tools & platforms**
 
-<img src="./assets/tiles/git.svg" width="48" height="48" alt="Git" title="Git" align="middle"> <img src="./assets/tiles/githubactions.svg" width="48" height="48" alt="GitHub Actions" title="GitHub Actions" align="middle"> <img src="./assets/tiles/docker.svg" width="48" height="48" alt="Docker / Docker Compose" title="Docker / Docker Compose" align="middle"> <img src="./assets/tiles/linux.svg" width="48" height="48" alt="Linux / WSL2" title="Linux / WSL2" align="middle"> <img src="./assets/tiles/windows11.svg" width="48" height="48" alt="Windows" title="Windows" align="middle">
+<img src="./assets/tiles/git.svg" width="48" height="48" alt="Git" title="Git" align="middle"> <img src="./assets/tiles/githubactions.svg" width="48" height="48" alt="GitHub Actions" title="GitHub Actions" align="middle"> <img src="./assets/tiles/docker.svg" width="48" height="48" alt="Docker Compose" title="Docker Compose" align="middle"> <img src="./assets/tiles/linux.svg" width="48" height="48" alt="Linux / WSL2" title="Linux / WSL2" align="middle"> <img src="./assets/tiles/windows11.svg" width="48" height="48" alt="Windows" title="Windows" align="middle">
 
 ## Education
 
