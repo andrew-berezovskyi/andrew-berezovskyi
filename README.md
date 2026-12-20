@@ -28,7 +28,7 @@ An independent x86-64 desktop operating system with a custom modular monolithic 
 
 ### Full-stack development
 
-#### <img src="./assets/projects/playboard.svg" width="28" height="28" align="middle" alt="PlayBoard logo"> [PlayBoard](https://github.com/andrew-berezovskyi/PlayBoard)
+#### <img src="./assets/projects/playboard.svg" width="28" height="28" align="absmiddle" alt="PlayBoard logo"> [PlayBoard](https://github.com/andrew-berezovskyi/PlayBoard)
 
 Bilingual board-game platform with lessons, matchmaking, live games and a Vue storefront. It is in public beta, with automated build, integration and browser checks.
 
@@ -36,7 +36,7 @@ Bilingual board-game platform with lessons, matchmaking, live games and a Vue st
 
 **[Live demo](https://playboard-rc19.onrender.com/)**
 
-#### <img src="./assets/projects/book.svg" width="28" height="28" align="middle" alt="Workshop icon"> [SkillBridge](https://github.com/andrew-berezovskyi/SkillBridge)
+#### <img src="./assets/projects/book.svg" width="28" height="28" align="absmiddle" alt="Workshop icon"> [SkillBridge](https://github.com/andrew-berezovskyi/SkillBridge)
 
 Server-rendered workshop discovery and enrollment application with organizer workflows, capacity constraints and transactional updates. This educational project includes automated tests and a local Docker environment.
 
@@ -44,13 +44,13 @@ Server-rendered workshop discovery and enrollment application with organizer wor
 
 ### Backend & API engineering
 
-#### <img src="./assets/projects/calendar.svg" width="28" height="28" align="middle" alt="Booking calendar icon"> [Conference Room Booking API](https://github.com/andrew-berezovskyi/Conference-Booking-API)
+#### <img src="./assets/projects/calendar.svg" width="28" height="28" align="absmiddle" alt="Booking calendar icon"> [Conference Room Booking API](https://github.com/andrew-berezovskyi/Conference-Booking-API)
 
 REST API for availability, time-slot bookings, pricing and utilization reports, with transactional overlap prevention. A tested educational reference implementation.
 
 <img src="./assets/tiles/python.svg" width="28" height="28" alt="Python standard library" title="Python standard library" align="middle"> <img src="./assets/tiles/sqlite.svg" width="28" height="28" alt="SQLite" title="SQLite" align="middle"> <img src="./assets/tiles/openapi.svg" width="28" height="28" alt="OpenAPI" title="OpenAPI" align="middle"> <img src="./assets/tiles/docker.svg" width="28" height="28" alt="Docker / Docker Compose" title="Docker / Docker Compose" align="middle">
 
-#### <img src="./assets/projects/pulse.svg" width="28" height="28" align="middle" alt="Equipment monitoring icon"> [Equipment-Monitoring](https://github.com/andrew-berezovskyi/Equipment-Monitoring)
+#### <img src="./assets/projects/pulse.svg" width="28" height="28" align="absmiddle" alt="Equipment monitoring icon"> [Equipment-Monitoring](https://github.com/andrew-berezovskyi/Equipment-Monitoring)
 
 University team Web API for equipment registration, measurements, threshold warnings and maintenance planning. Containerized coursework with SQLite and PostgreSQL integration checks.
 
@@ -58,7 +58,7 @@ University team Web API for equipment registration, measurements, threshold warn
 
 ### Database & desktop engineering
 
-#### <img src="./assets/projects/database.svg" width="28" height="28" align="middle" alt="Database icon"> [Meridian Hotels](https://github.com/andrew-berezovskyi/Meridian-Hotels)
+#### <img src="./assets/projects/database.svg" width="28" height="28" align="absmiddle" alt="Database icon"> [Meridian Hotels](https://github.com/andrew-berezovskyi/Meridian-Hotels)
 
 Windows desktop application and SQL Server database for hotel availability, bookings, payment summaries and transactional tariff updates. Database programming coursework with automated installation and rollback checks.
 
